@@ -2,8 +2,10 @@ import { useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import CaseStudies from './components/CaseStudies';
+import HowItWorks from './components/HowItWorks';
 import Services from './components/Services';
 import About from './components/About';
+import FAQ from './components/FAQ';
 import CTA from './components/CTA';
 import Footer from './components/Footer';
 import { gsap } from 'gsap';
@@ -17,10 +19,8 @@ function App() {
       const sections = gsap.utils.toArray('section');
       
       sections.forEach((section, index) => {
-        // Prepare sections so they can be stacked and layered safely mapping z-indexes if necessary, 
-        // though standard DOM flow puts later elements on top, which is what we want.
-        
-        if (index === sections.length - 1) return; // Don't pin the last section
+        // Skip pinning the last section so the footer overlaps properly
+        if (index === sections.length - 1) return; 
         
         const nextSection = sections[index + 1];
         
@@ -45,7 +45,7 @@ function App() {
             trigger: nextSection,
             start: "top bottom",
             end: "top top",
-            scrub: true, // Enable smoothing by using scrub: 0.5 instead of true? Let's use scrub: true as it follows scroll exactly
+            scrub: true,
           }
         });
       });
@@ -60,8 +60,10 @@ function App() {
       <main>
         <Hero />
         <CaseStudies />
+        <HowItWorks />
         <Services />
         <About />
+        <FAQ />
         <CTA />
       </main>
       <Footer />
