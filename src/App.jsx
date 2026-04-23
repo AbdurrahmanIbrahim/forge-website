@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import Navbar from './components/Navbar';
+import VideoHero from './components/VideoHero';
 import Hero from './components/Hero';
 import CaseStudies from './components/CaseStudies';
 import HowItWorks from './components/HowItWorks';
@@ -58,6 +59,7 @@ function App() {
     <div className="bg-background min-h-screen text-primary selection:bg-accent selection:text-white font-body relative">
       <Navbar />
       <main>
+        <VideoHero />
         <Hero />
         <CaseStudies />
         <HowItWorks />
