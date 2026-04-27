@@ -33,19 +33,15 @@ export default function About() {
         
         <div ref={textRef} className="space-y-8 font-body text-lg md:text-xl text-[#b0b0b0] leading-relaxed">
           <p className="text-primary font-semibold text-2xl">
-            Forge is Mike Langdon and Abdul.
-          </p>
-          
-          <p>
-            Mike ran one of the most successful e-commerce agencies in Sydney and manages a property portfolio in Colombia. He knows what it's like to run a business where half your day disappears into work that shouldn't need a human.
-          </p>
-          
-          <p>
-            Abdul is a systems architect who builds complex AI automations that actually hold up in production.
+            Forge is Mike and Abdul.
           </p>
 
-          <p className="border-l border-accent pl-6 py-2 my-8 text-primary italic text-2xl font-display">
-            Not prototypes. Not demos. Systems that run every day without breaking.
+          <p>
+            Mike ran one of the most successful e-commerce video production agencies in Sydney and manages a property portfolio in Colombia as well as a publishing agency in England. He knows what it's like to run businesses where half your day disappears into work that shouldn't need a human.
+          </p>
+
+          <p>
+            Abdul is a systems architect who builds complex AI automations that actually hold up in production. Not prototypes. Not demos. Systems that run every day without breaking.
           </p>
           
           <p>

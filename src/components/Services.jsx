@@ -48,7 +48,7 @@ export default function Services() {
             <div className="font-mono text-xl text-primary mb-6">
               <span className="text-muted line-through mr-2">$1,500</span>$750 <span className="text-[10px] text-accent uppercase ml-1">(launch pricing)</span>
             </div>
-            <p className="font-body text-sm text-muted mb-8 pb-8 border-b border-border/50 leading-[1.6]">
+            <p className="font-body text-sm text-muted mb-8 pb-8 border-b border-border/50 leading-[1.6] min-h-[6.5rem]">
               A 90-minute deep dive into your business, followed by a personalized report showing exactly where AI can save you time and money.
             </p>
             
@@ -93,7 +93,7 @@ export default function Services() {
             <div className="font-mono text-xl text-primary mb-6">
               <span className="text-muted line-through mr-2 text-sm">From $10,000</span><br className="block sm:hidden" />From $5,000 <span className="text-[10px] text-accent uppercase ml-1">(launch pricing)</span>
             </div>
-            <p className="font-body text-sm text-muted mb-8 pb-8 border-b border-border/50 leading-[1.6]">
+            <p className="font-body text-sm text-muted mb-8 pb-8 border-b border-border/50 leading-[1.6] min-h-[6.5rem]">
               One workflow, built end-to-end. We take the highest-priority opportunity from your AI Opportunity Map and turn it into a working system.
             </p>
             
@@ -129,7 +129,7 @@ export default function Services() {
             <div className="font-mono text-xl text-primary mb-6">
               <span className="text-muted line-through mr-2 text-sm">From $20,000</span><br className="block sm:hidden" />From $10,000 <span className="text-[10px] text-accent uppercase ml-1">(launch pricing)</span>
             </div>
-            <p className="font-body text-sm text-muted mb-8 pb-8 border-b border-border/50 leading-[1.6]">
+            <p className="font-body text-sm text-muted mb-8 pb-8 border-b border-border/50 leading-[1.6] min-h-[6.5rem]">
               Multiple integrated automations across your business. This is for companies that are ready to go all-in on AI operations.
             </p>
             

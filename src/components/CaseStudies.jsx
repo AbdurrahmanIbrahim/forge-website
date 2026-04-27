@@ -89,7 +89,7 @@ export default function CaseStudies() {
             
             <div className="prose prose-invert max-w-none space-y-4 font-body text-base md:text-lg text-[#b0b0b0] leading-[1.6]">
               <p>A healthcare business came to us with a problem they didn't fully understand yet. They knew things felt slow, but they couldn't pinpoint where the time was going.</p>
-              <p>We ran an audit and found over 40 hours a month — a full working week — being burned on manual processes that didn't need a human touch. We built an AI system that runs those processes end-to-end.</p>
+              <p>We ran an audit and found over 40 hours a month — a full working week — being burned on manual social media processes. We built an AI system that runs those processes end-to-end.</p>
               <p>They got their time back. Their output went up. And nobody had to be hired or let go — the system just handled what shouldn't have been manual in the first place.</p>
             </div>
             

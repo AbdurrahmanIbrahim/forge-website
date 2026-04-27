@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     q: "What tools do you build with?",
-    a: "We are platform agnostic but prefer production-grade, highly scalable stacks. Our typical deployments involve a mix of n8n, Make, Python, custom APIs, Claude 3.5 Sonnet, and OpenAI, heavily relying on resilient webhook architectures."
+    a: "We are platform agnostic and equally comfortable working within your existing tech stack. When we pick the tools ourselves, we prefer production-grade, highly scalable stacks — typically a mix of n8n, Make, Python, custom APIs, Claude, OpenAI, and Supabase, heavily relying on resilient webhook architectures."
   },
   {
     q: "What happens after the automation is built?",
@@ -35,7 +35,7 @@ export default function FAQ() {
   };
 
   return (
-    <section className="py-24 px-6 relative z-10 bg-background border-t border-border overflow-hidden">
+    <section className="pt-24 pb-48 px-6 relative z-10 bg-background border-t border-border overflow-hidden">
       {/* Subtle Background Glow for Glass Effect */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-accent/5 blur-[150px] rounded-full z-0 pointer-events-none"></div>
       
