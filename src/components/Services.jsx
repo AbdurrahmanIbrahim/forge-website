@@ -45,7 +45,7 @@ export default function Services() {
           <div className="service-card flex flex-col h-full bg-surface p-8 relative border border-border rounded-[2rem] hover:bg-[#1a1a1e] hover:-translate-y-2 hover:scale-[1.02] hover:shadow-[0_20px_40px_-15px_rgba(255,74,28,0.15)] transition-all duration-300 z-0 hover:z-10 shadow-[inset_0_0_80px_rgba(255,74,28,0.02)]">
             <div className="font-mono text-[12px] text-accent uppercase tracking-[0.12em] mb-4">Start Here</div>
             <h3 className="font-display text-2xl font-semibold mb-2 text-primary">AI Opportunity Map</h3>
-            <div className="font-mono text-xl text-primary mb-6">
+            <div className="font-mono text-xl text-primary mb-6 min-h-[3.5rem]">
               <span className="text-muted line-through mr-2">$1,500</span>$750 <span className="text-[10px] text-accent uppercase ml-1">(launch pricing)</span>
             </div>
             <p className="font-body text-sm text-muted mb-8 pb-8 border-b border-border/50 leading-[1.6] min-h-[6.5rem]">
@@ -90,7 +90,7 @@ export default function Services() {
           <div className="service-card flex flex-col h-full bg-surface p-8 relative border border-border rounded-[2rem] hover:bg-[#1a1a1e] hover:-translate-y-2 hover:scale-[1.02] hover:shadow-[0_20px_40px_-15px_rgba(255,74,28,0.15)] transition-all duration-300 z-0 hover:z-10">
             <div className="font-mono text-[12px] text-transparent uppercase tracking-[0.12em] mb-4 select-none">.</div>
             <h3 className="font-display text-2xl font-semibold mb-2 text-primary">Single Automation Build</h3>
-            <div className="font-mono text-xl text-primary mb-6">
+            <div className="font-mono text-xl text-primary mb-6 min-h-[3.5rem]">
               <span className="text-muted line-through mr-2 text-sm">From $10,000</span><br className="block sm:hidden" />From $5,000 <span className="text-[10px] text-accent uppercase ml-1">(launch pricing)</span>
             </div>
             <p className="font-body text-sm text-muted mb-8 pb-8 border-b border-border/50 leading-[1.6] min-h-[6.5rem]">
@@ -126,7 +126,7 @@ export default function Services() {
           <div className="service-card flex flex-col h-full bg-surface p-8 relative border border-border rounded-[2rem] hover:bg-[#1a1a1e] hover:-translate-y-2 hover:scale-[1.02] hover:shadow-[0_20px_40px_-15px_rgba(255,74,28,0.15)] transition-all duration-300 z-0 hover:z-10">
             <div className="font-mono text-[12px] text-transparent uppercase tracking-[0.12em] mb-4 select-none">.</div>
             <h3 className="font-display text-2xl font-semibold mb-2 text-primary">Full Pipeline</h3>
-            <div className="font-mono text-xl text-primary mb-6">
+            <div className="font-mono text-xl text-primary mb-6 min-h-[3.5rem]">
               <span className="text-muted line-through mr-2 text-sm">From $20,000</span><br className="block sm:hidden" />From $10,000 <span className="text-[10px] text-accent uppercase ml-1">(launch pricing)</span>
             </div>
             <p className="font-body text-sm text-muted mb-8 pb-8 border-b border-border/50 leading-[1.6] min-h-[6.5rem]">
